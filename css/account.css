@@ -5,8 +5,22 @@
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
+.body {
+  background-image: url(../img/notebook-globe-blue-background-flat-lay.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 16cm;
+
+}
 /* Căn giữa thẻ main trên màn hình */
 .auth-main {
+  background-image: url(../img/notebook-globe-blue-background-flat-lay.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 16cm;
+  
   display: flex;
   justify-content: center;
   align-items: center;
@@ -98,4 +112,26 @@
 
 .auth-footer a:hover {
   color: #0958d9;
+}
+
+/* Đường kẻ ngang */
+.line{
+    margin: 20px;
+    height: 1px;
+}
+.underline{
+    background-color: #f77f00;
+    margin: -1.7rem 100px 17px 100px;
+    height: 2.5px;
+}
+
+.line1{
+    background-color: rgb(195, 195, 195);
+    margin: 20px;
+    height: 1px;
+}
+.underline1{
+    background-color: #f77f00;
+    margin: -1.7rem 60px 17px 60px;
+    height: 2.5px;
 }
