@@ -4,9 +4,10 @@ if (signupForm) {
   signupForm.addEventListener('submit', function (e) {
     e.preventDefault();
 
-    const email = document.getElementById('signup-email').value;
-    const password = document.getElementById('signup-password').value;
-    const confirmPassword = document.getElementById('signup-confirm').value;
+    const email = document.getElementById('signup-email').value.trim();
+    const password = document.getElementById('signup-password').value.trim();
+    const confirmPassword = document.getElementById('signup-confirm').value.trim();
+    const name = email.split('@')[0];
 
     if (password !== confirmPassword) {
       alert('Mật khẩu xác nhận không trùng khớp!');
@@ -20,7 +21,7 @@ if (signupForm) {
       return;
     }
 
-    users.push({ email, password });
+    users.push({ name, email, password });
     localStorage.setItem('listUsers', JSON.stringify(users));
 
     alert('Đăng ký tài khoản thành công!');
@@ -34,8 +35,8 @@ if (signinForm) {
   signinForm.addEventListener('submit', function (e) {
     e.preventDefault();
 
-    const email = document.getElementById('signin-email').value;
-    const password = document.getElementById('signin-password').value;
+    const email = document.getElementById('signin-email').value.trim();
+    const password = document.getElementById('signin-password').value.trim();
 
     let users = JSON.parse(localStorage.getItem('listUsers')) || [];
     const validUser = users.find(u => u.email === email && u.password === password);
