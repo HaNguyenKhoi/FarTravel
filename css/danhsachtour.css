@@ -365,6 +365,9 @@ main.dark-mode {
     color: #d97706;
 }
 
+
+
+/*style giỏ hàng*/
 .cart-open-button,
 .cart-update-button,
 .cart-remove-button,
@@ -442,6 +445,9 @@ main.dark-mode {
 .cart-item-controls input { width: 70px; padding: 7px; }
 .cart-remove-button, .cart-clear-button { padding: 8px 12px; background: #dc2626; color: #fff; }
 .cart-footer { margin-top: 12px; padding-top: 14px; border-top: 1px solid #e5e7eb; }
+
+
+
 
 @media (max-width: 520px) {
     .cart-item, .cart-footer { align-items: flex-start; flex-direction: column; }
